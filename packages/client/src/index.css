@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* 主题 token（与 shared/theme.ts 对应；预览画布内使用） */
+:root {
+  --mck-primary: #051c2c;
+  --mck-accent: #2251ff;
+  --mck-accent-light: #aac6ff;
+  --mck-positive: #00a38d;
+  --mck-negative: #e5546c;
+  --mck-ink: #121212;
+  --mck-ink-secondary: #4d4d4d;
+  --mck-line: #d6d6d6;
+  --mck-bg-subtle: #f0f2f5;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family:
+    -apple-system, "Segoe UI", "Microsoft YaHei", "微软雅黑", sans-serif;
+  background: #f5f6f8;
+  color: #121212;
+}
+
+/* 幻灯片预览画布内的字体（贴近导出效果） */
+.slide-canvas {
+  font-family: Arial, "Microsoft YaHei", "微软雅黑", sans-serif;
+}
+.slide-canvas .font-heading {
+  font-family: Georgia, "Microsoft YaHei", "微软雅黑", serif;
+}
